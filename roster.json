@@ -1,7 +1,7 @@
 {
  "v": 1,
  "salt": "d6a22d52e75deaa4",
- "tp": "df2149786598cfc2c08661d37a5f2542e8ea2bacc500238a58b5fa1e4dc36b08",
+ "tp": "d09dc72bc5283e9172a103f37b6c9808faf53af035801c905dd5f684b79f2c95",
  "cfg": {
   "s2": false,
   "hl": {
@@ -26,7 +26,9 @@
     "1-2-2",
     "1-2-3"
    ]
-  }
+  },
+  "es": true,
+  "se": false
  },
  "classes": []
 }
